@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/genifact/genifix-releases/releases/latest"><b>⬇︎ Download the latest version</b></a>
+  <a href="https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg"><b>⬇︎ Download GeniFix</b></a>
   &nbsp;·&nbsp; macOS 13 Ventura or later &nbsp;·&nbsp; Apple Silicon &amp; Intel
 </p>
 
@@ -43,9 +43,9 @@ Every feature can be turned on or off in Settings.
 
 ## Install
 
-1. [Download](https://github.com/genifact/genifix-releases/releases/latest) `GeniFix-x.y.zip` and open it.
+1. [Download GeniFix.dmg](https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg) and open it.
 2. Drag **GeniFix** to your **Applications** folder and open it.
-3. When asked, allow **Accessibility** in *System Settings → Privacy & Security → Accessibility*. GeniFix needs it to read the selected text and type the fix.
+3. GeniFix walks you through allowing access in System Settings, step by step. It needs it to read the selected text and type the fix.
 
 GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates itself automatically.
 
@@ -77,9 +77,9 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 כל יכולת נדלקת ונכבית בהגדרות.
 
 ### התקנה
-1. [הורידו](https://github.com/genifact/genifix-releases/releases/latest) את `GeniFix-x.y.zip` ופתחו אותו.
+1. [הורידו את GeniFix.dmg](https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg) ופתחו אותו.
 2. גררו את **GeniFix** לתיקיית **יישומים** ופתחו.
-3. אשרו **נגישות** ב*הגדרות המערכת ← פרטיות ואבטחה ← נגישות*.
+3. GeniFix תדריך אתכם צעד אחר צעד לאשר גישה בהגדרות המערכת.
 
 האפליקציה חתומה ב-Developer ID ומאושרת על ידי Apple, ומתעדכנת לבד.
 
