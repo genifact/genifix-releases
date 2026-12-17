@@ -44,7 +44,7 @@ Every feature can be turned on or off in Settings.
 ## Install
 
 1. [Download GeniFix.dmg](https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg) and open it.
-2. Drag **GeniFix** to your **Applications** folder and open it.
+2. Double-click **GeniFix**. It installs itself in Applications and opens.
 3. GeniFix walks you through allowing access in System Settings, step by step. It needs it to read the selected text and type the fix.
 
 GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates itself automatically.
@@ -78,7 +78,7 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 
 ### התקנה
 1. [הורידו את GeniFix.dmg](https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg) ופתחו אותו.
-2. גררו את **GeniFix** לתיקיית **יישומים** ופתחו.
+2. לחצו פעמיים על **GeniFix**. היא תתקין את עצמה בתיקיית היישומים ותיפתח.
 3. GeniFix תדריך אתכם צעד אחר צעד לאשר גישה בהגדרות המערכת.
 
 האפליקציה חתומה ב-Developer ID ומאושרת על ידי Apple, ומתעדכנת לבד.
