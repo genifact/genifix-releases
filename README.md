@@ -31,14 +31,14 @@ Typed `akuo` when you meant **שלום**? Wrote `יקךךם` instead of **hello*
 | **Undo with ⌫** | Didn't want that fix? Press ⌫ right after. Undo the same word twice and GeniFix won't touch it again. |
 | **Mixed text** | Only the words in the wrong layout are converted; the rest stays as it is. |
 | **Caps Lock rescue** | `hELLO` becomes `Hello`, and Caps Lock is turned off. |
-| **Keyboard per app** | WhatsApp always in Hebrew, Terminal always in English. |
+| **Keyboard per app** | WhatsApp always in Hebrew, Safari always in English. |
 | **Text tools** | Swap upper/lower case, remove Hebrew niqqud. |
 | **Three languages** | The whole interface is available in Hebrew, English and German. |
 
 Every feature can be turned on or off in Settings.
 
 <p align="center">
-  <img src="assets/typing.png" width="500" alt="GeniFix settings — Typing">&nbsp;&nbsp;<img src="assets/settings.png" width="500" alt="GeniFix settings — General">
+  <img src="assets/typing.png" width="500" alt="GeniFix settings — Typing">
 </p>
 
 ## Install
@@ -53,7 +53,8 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 
 - What you type **never leaves your Mac**. GeniFix has no account, no analytics and no server.
 - Words are checked with macOS's built-in spell checker, on your device.
-- Nothing you type is saved. The only network request is the update check, to this page.
+- What you type is not saved. The only thing GeniFix keeps is your list of words not to fix, on your Mac.
+- The only network request is the update check, to this page.
 
 ---
 
@@ -70,7 +71,7 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 - **ביטול ב-⌫:** ⌫ מיד אחרי תיקון מחזיר את המקור. מילה שתבטלו פעמיים לא תתוקן יותר.
 - **טקסט מעורב:** רק המילים בפריסה הלא נכונה מומרות.
 - **Caps Lock:** `hELLO` הופך ל-`Hello`, ו-Caps Lock נכבה.
-- **מקלדת לפי אפליקציה:** וואטסאפ תמיד בעברית, טרמינל תמיד באנגלית.
+- **מקלדת לפי אפליקציה:** וואטסאפ תמיד בעברית, Safari תמיד באנגלית.
 - **כלי טקסט:** החלפת אותיות גדולות וקטנות, והסרת ניקוד.
 
 כל יכולת נדלקת ונכבית בהגדרות.
@@ -83,7 +84,7 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 האפליקציה חתומה ב-Developer ID ומאושרת על ידי Apple, ומתעדכנת לבד.
 
 ### פרטיות
-מה שאתם מקלידים לא יוצא מהמק. אין חשבון, אין סטטיסטיקות ואין שרת. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשה היחידה לרשת היא בדיקת העדכונים, לדף הזה.
+מה שאתם מקלידים לא יוצא מהמק ולא נשמר. אין חשבון, אין סטטיסטיקות ואין שרת. הדבר היחיד שנשמר הוא רשימת המילים שלא מתקנים, על המק שלכם. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשה היחידה לרשת היא בדיקת העדכונים, לדף הזה.
 
 </div>
 
