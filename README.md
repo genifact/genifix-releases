@@ -1,0 +1,94 @@
+<p align="center">
+  <img src="assets/icon.png" width="128" alt="GeniFix">
+</p>
+
+<h1 align="center">GeniFix</h1>
+
+<p align="center">
+  <b>Fixes text typed in the wrong keyboard layout — Hebrew · English · German</b><br>
+  A native macOS menu bar app by <b>Genifact</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/8413361-gif/genifix-releases/releases/latest"><b>⬇︎ Download the latest version</b></a>
+  &nbsp;·&nbsp; macOS 13 Ventura or later &nbsp;·&nbsp; Apple Silicon (M1 and later)
+</p>
+
+<p align="center">
+  <img src="assets/about.png" width="320" alt="GeniFix">
+</p>
+
+---
+
+## What it does
+
+Typed `akuo` when you meant **שלום**? Wrote `יקךךם` instead of **hello**? GeniFix fixes it — with one shortcut, or automatically as you type.
+
+| | |
+|---|---|
+| **⌘H — Convert to Hebrew** | Select text (or just press — the last word is taken) and it is retyped in the right layout. Shortcuts for English and German too. |
+| **Fix as you type** | A word that isn't a word in the layout you typed it in, but is one in another, is fixed when you press Space — and the keyboard switches for you. |
+| **Undo with ⌫** | Didn't want that fix? Press ⌫ right after. Undo the same word twice and GeniFix won't touch it again. |
+| **Mixed text** | Only the words in the wrong layout are converted; the rest stays as it is. |
+| **Caps Lock rescue** | `hELLO` becomes `Hello`, and Caps Lock is turned off. |
+| **Keyboard per app** | WhatsApp always in Hebrew, Terminal always in English. |
+| **Text tools** | Swap upper/lower case, remove Hebrew niqqud. |
+| **Three languages** | The whole interface is available in Hebrew, English and German. |
+
+Every feature can be turned on or off in Settings.
+
+<p align="center">
+  <img src="assets/typing.png" width="500" alt="GeniFix settings — Typing">&nbsp;&nbsp;<img src="assets/settings.png" width="500" alt="GeniFix settings — General">
+</p>
+
+## Install
+
+1. [Download](https://github.com/8413361-gif/genifix-releases/releases/latest) `GeniFix-x.y.zip` and open it.
+2. Drag **GeniFix** to your **Applications** folder and open it.
+3. When asked, allow **Accessibility** in *System Settings → Privacy & Security → Accessibility*. GeniFix needs it to read the selected text and type the fix.
+
+GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates itself automatically.
+
+## Privacy
+
+- What you type **never leaves your Mac**. GeniFix has no account, no analytics and no server.
+- Words are checked with macOS's built-in spell checker, on your device.
+- Nothing you type is saved. The only network request is the update check, to this page.
+
+---
+
+<div dir="rtl">
+
+## בעברית
+
+**GeniFix מתקנת טקסט שהוקלד בפריסת מקלדת שגויה: עברית, אנגלית וגרמנית.** אפליקציה לשורת התפריטים של המק, מבית **Genifact**.
+
+הקלדתם `akuo` במקום **שלום**? GeniFix מתקנת: בקיצור אחד (⌘H לעברית), או לבד, תוך כדי הקלדה.
+
+- **⌘H, המר לעברית:** מסמנים טקסט, או רק לוחצים, ואז המילה האחרונה נלקחת. הטקסט מוקלד מחדש בפריסה הנכונה. יש קיצורים גם לאנגלית ולגרמנית.
+- **תיקון תוך כדי הקלדה:** מילה שאינה מילה בשפה שבה הוקלדה, אבל היא מילה בשפה אחרת, מתוקנת ברווח. המקלדת מתחלפת לבד.
+- **ביטול ב-⌫:** ⌫ מיד אחרי תיקון מחזיר את המקור. מילה שתבטלו פעמיים לא תתוקן יותר.
+- **טקסט מעורב:** רק המילים בפריסה הלא נכונה מומרות.
+- **Caps Lock:** `hELLO` הופך ל-`Hello`, ו-Caps Lock נכבה.
+- **מקלדת לפי אפליקציה:** וואטסאפ תמיד בעברית, טרמינל תמיד באנגלית.
+- **כלי טקסט:** החלפת אותיות גדולות וקטנות, והסרת ניקוד.
+
+כל יכולת נדלקת ונכבית בהגדרות.
+
+### התקנה
+1. [הורידו](https://github.com/8413361-gif/genifix-releases/releases/latest) את `GeniFix-x.y.zip` ופתחו אותו.
+2. גררו את **GeniFix** לתיקיית **יישומים** ופתחו.
+3. אשרו **נגישות** ב*הגדרות המערכת ← פרטיות ואבטחה ← נגישות*.
+
+האפליקציה חתומה ב-Developer ID ומאושרת על ידי Apple, ומתעדכנת לבד.
+
+### פרטיות
+מה שאתם מקלידים לא יוצא מהמק. אין חשבון, אין סטטיסטיקות ואין שרת. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשה היחידה לרשת היא בדיקת העדכונים, לדף הזה.
+
+</div>
+
+---
+
+<p align="center">
+  © 2026 Genifact · Free to use · <a href="LICENSE">License</a>
+</p>
