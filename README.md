@@ -55,6 +55,7 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 - Words are checked with macOS's built-in spell checker, on your device.
 - What you type is not saved. The only thing GeniFix keeps is your list of words not to fix, on your Mac.
 - The only network request is the update check, to this page.
+- In password fields GeniFix is completely off: nothing is converted, fixed or kept.
 
 ---
 
@@ -84,7 +85,7 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 האפליקציה חתומה ב-Developer ID ומאושרת על ידי Apple, ומתעדכנת לבד.
 
 ### פרטיות
-מה שאתם מקלידים לא יוצא מהמק ולא נשמר. אין חשבון, אין סטטיסטיקות ואין שרת. הדבר היחיד שנשמר הוא רשימת המילים שלא מתקנים, על המק שלכם. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשה היחידה לרשת היא בדיקת העדכונים, לדף הזה.
+מה שאתם מקלידים לא יוצא מהמק ולא נשמר. אין חשבון, אין סטטיסטיקות ואין שרת. הדבר היחיד שנשמר הוא רשימת המילים שלא מתקנים, על המק שלכם. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשה היחידה לרשת היא בדיקת העדכונים, לדף הזה. בשדות סיסמה GeniFix כבויה לגמרי: לא ממירה, לא מתקנת ולא שומרת דבר.
 
 </div>
 
