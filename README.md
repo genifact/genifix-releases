@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/genifact/genifix-releases/releases/latest"><b>⬇︎ Download the latest version</b></a>
-  &nbsp;·&nbsp; macOS 13 Ventura or later &nbsp;·&nbsp; Apple Silicon (M1 and later)
+  &nbsp;·&nbsp; macOS 13 Ventura or later &nbsp;·&nbsp; Apple Silicon &amp; Intel
 </p>
 
 <p align="center">
