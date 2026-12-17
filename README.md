@@ -24,6 +24,8 @@
 
 Typed `akuo` when you meant **שלום**? Wrote `יקךךם` instead of **hello**? GeniFix fixes it — with one shortcut, or automatically as you type.
 
+A free keyboard layout switcher and wrong-layout text converter for Mac: English to Hebrew, Hebrew to English, and German — like Punto Switcher, for Hebrew.
+
 | | |
 |---|---|
 | **⌘H — Convert to Hebrew** | Select text (or just press — the last word is taken) and it is retyped in the right layout. Shortcuts for English and German too. |
@@ -66,6 +68,8 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 **GeniFix מתקנת טקסט שהוקלד בפריסת מקלדת שגויה: עברית, אנגלית וגרמנית.** אפליקציה לשורת התפריטים של המק, מבית **Genifact**.
 
 הקלדתם `akuo` במקום **שלום**? GeniFix מתקנת: בקיצור אחד (⌘H לעברית), או לבד, תוך כדי הקלדה.
+
+שכחתם להחליף שפה והיצא ג׳יבריש? כתבתם באנגלית במקום בעברית, או בעברית במקום באנגלית? GeniFix היא מחליף שפה אוטומטי ותיקון קלט הפוך למק: ממירה אנגלית לעברית ועברית לאנגלית, ומתקנת טקסט שהוקלד בשפה הלא נכונה. חינם.
 
 - **⌘H, המר לעברית:** מסמנים טקסט, או רק לוחצים, ואז המילה האחרונה נלקחת. הטקסט מוקלד מחדש בפריסה הנכונה. יש קיצורים גם לאנגלית ולגרמנית.
 - **תיקון תוך כדי הקלדה:** מילה שאינה מילה בשפה שבה הוקלדה, אבל היא מילה בשפה אחרת, מתוקנת ברווח. המקלדת מתחלפת לבד.
