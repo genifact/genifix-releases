@@ -34,7 +34,8 @@ A free keyboard layout switcher and wrong-layout text converter for Mac: English
 | **Mixed text** | Only the words in the wrong layout are converted; the rest stays as it is. |
 | **Caps Lock rescue** | `hELLO` becomes `Hello`, and Caps Lock is turned off. |
 | **Keyboard per app** | WhatsApp always in Hebrew, Safari always in English. |
-| **Text tools** | Swap upper/lower case, remove Hebrew niqqud. |
+| **Hebrew niqqud** | Add or remove niqqud on the selected text, from the menu or with your own shortcut. Runs entirely on your Mac, after a one-time 10 MB download. Added automatically, so give it a quick check. |
+| **Text tools** | Swap upper/lower case. |
 | **Three languages** | The whole interface is available in Hebrew, English and German. |
 
 Every feature can be turned on or off in Settings.
@@ -56,7 +57,7 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 - What you type **never leaves your Mac**. GeniFix has no account, no analytics and no server.
 - Words are checked with macOS's built-in spell checker, on your device.
 - What you type is not saved. The only thing GeniFix keeps is your list of words not to fix, on your Mac.
-- The only network request is the update check, to this page.
+- The only network requests go to GitHub: the update check, and the one-time niqqud download if you choose it.
 - In password fields GeniFix is completely off: nothing is converted, fixed or kept.
 
 ---
@@ -77,7 +78,8 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 - **טקסט מעורב:** רק המילים בפריסה הלא נכונה מומרות.
 - **Caps Lock:** `hELLO` הופך ל-`Hello`, ו-Caps Lock נכבה.
 - **מקלדת לפי אפליקציה:** וואטסאפ תמיד בעברית, Safari תמיד באנגלית.
-- **כלי טקסט:** החלפת אותיות גדולות וקטנות, והסרת ניקוד.
+- **ניקוד:** הוספה והסרה של ניקוד בטקסט המסומן, מהתפריט או בקיצור שתבחרו. הכול נעשה על המק, אחרי הורדה חד-פעמית של 10MB. הניקוד נוצר אוטומטית, ולכן כדאי לעבור עליו.
+- **כלי טקסט:** החלפת אותיות גדולות וקטנות.
 
 כל יכולת נדלקת ונכבית בהגדרות.
 
@@ -89,11 +91,15 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 האפליקציה חתומה ב-Developer ID ומאושרת על ידי Apple, ומתעדכנת לבד.
 
 ### פרטיות
-מה שאתם מקלידים לא יוצא מהמק ולא נשמר. אין חשבון, אין סטטיסטיקות ואין שרת. הדבר היחיד שנשמר הוא רשימת המילים שלא מתקנים, על המק שלכם. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשה היחידה לרשת היא בדיקת העדכונים, לדף הזה. בשדות סיסמה GeniFix כבויה לגמרי: לא ממירה, לא מתקנת ולא שומרת דבר.
+מה שאתם מקלידים לא יוצא מהמק ולא נשמר. אין חשבון, אין סטטיסטיקות ואין שרת. הדבר היחיד שנשמר הוא רשימת המילים שלא מתקנים, על המק שלכם. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשות היחידות לרשת הן ל-GitHub: בדיקת העדכונים, והורדה חד-פעמית של הניקוד אם בחרתם בו. בשדות סיסמה GeniFix כבויה לגמרי: לא ממירה, לא מתקנת ולא שומרת דבר.
 
 </div>
 
 ---
+
+<p align="center">
+  Hebrew niqqud by <a href="https://github.com/elazarg/nakdimon">Nakdimon</a>, © 2022 Elazar Gershuni, <a href="niqqud/LICENSE.txt">MIT License</a>
+</p>
 
 <p align="center">
   © 2026 Genifact · Free to use · <a href="LICENSE">License</a>
