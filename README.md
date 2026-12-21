@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/icon.png" width="128" alt="GeniFix">
+  <img src="assets/icon.png" width="128" alt="genifix">
 </p>
 
-<h1 align="center">GeniFix</h1>
+<h1 align="center">genifix</h1>
 
 <p align="center">
   <b>Fixes text typed in the wrong keyboard layout — Hebrew · English · German</b><br>
@@ -10,19 +10,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg"><b>⬇︎ Download GeniFix</b></a>
+  <a href="https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg"><b>⬇︎ Download genifix</b></a>
   &nbsp;·&nbsp; macOS 13 Ventura or later &nbsp;·&nbsp; Apple Silicon &amp; Intel
 </p>
 
 <p align="center">
-  <img src="assets/about.png" width="320" alt="GeniFix">
+  <img src="assets/about.png" width="320" alt="genifix">
 </p>
 
 ---
 
 ## What it does
 
-Typed `akuo` when you meant **שלום**? Wrote `יקךךם` instead of **hello**? GeniFix fixes it — with one shortcut, or automatically as you type.
+Typed `akuo` when you meant **שלום**? Wrote `יקךךם` instead of **hello**? genifix fixes it — with one shortcut, or automatically as you type.
 
 A free keyboard layout switcher and wrong-layout text converter for Mac: English to Hebrew, Hebrew to English, and German — like Punto Switcher, for Hebrew.
 
@@ -30,7 +30,7 @@ A free keyboard layout switcher and wrong-layout text converter for Mac: English
 |---|---|
 | **⌘H — Convert to Hebrew** | Select text (or just press — the last word is taken) and it is retyped in the right layout. Shortcuts for English and German too. |
 | **Fix as you type** | A word that isn't a word in the layout you typed it in, but is one in another, is fixed when you press Space — and the keyboard switches for you. |
-| **Undo with ⌫** | Didn't want that fix? Press ⌫ right after. Undo the same word twice and GeniFix won't touch it again. |
+| **Undo with ⌫** | Didn't want that fix? Press ⌫ right after. Undo the same word twice and genifix won't touch it again. |
 | **Mixed text** | Only the words in the wrong layout are converted; the rest stays as it is. |
 | **Caps Lock rescue** | `hELLO` becomes `Hello`, and Caps Lock is turned off. |
 | **Keyboard per app** | WhatsApp always in Hebrew, Safari always in English. |
@@ -41,24 +41,24 @@ A free keyboard layout switcher and wrong-layout text converter for Mac: English
 Every feature can be turned on or off in Settings.
 
 <p align="center">
-  <img src="assets/typing.png" width="500" alt="GeniFix settings — Typing">
+  <img src="assets/typing.png" width="500" alt="genifix settings — Typing">
 </p>
 
 ## Install
 
 1. [Download GeniFix.dmg](https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg) and open it.
-2. Double-click **GeniFix**. It installs itself in Applications and opens.
-3. GeniFix walks you through allowing access in System Settings, step by step. It needs it to read the selected text and type the fix.
+2. Double-click **genifix**. It installs itself in Applications and opens.
+3. genifix walks you through allowing access in System Settings, step by step. It needs it to read the selected text and type the fix.
 
-GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates itself automatically.
+genifix is signed with an Apple Developer ID and notarized by Apple. It updates itself automatically.
 
 ## Privacy
 
-- What you type **never leaves your Mac**. GeniFix has no account, no analytics and no server.
+- What you type **never leaves your Mac**. genifix has no account, no analytics and no server.
 - Words are checked with macOS's built-in spell checker, on your device.
-- What you type is not saved. The only thing GeniFix keeps is your list of words not to fix, on your Mac.
+- What you type is not saved. The only thing genifix keeps is your list of words not to fix, on your Mac.
 - The only network requests go to GitHub: the update check, and the one-time niqqud download if you choose it.
-- In password fields GeniFix is completely off: nothing is converted, fixed or kept.
+- In password fields genifix is completely off: nothing is converted, fixed or kept.
 
 ---
 
@@ -66,11 +66,11 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 
 ## בעברית
 
-**GeniFix מתקנת טקסט שהוקלד בפריסת מקלדת שגויה: עברית, אנגלית וגרמנית.** אפליקציה לשורת התפריטים של המק, מבית **Genifact**.
+**genifix מתקנת טקסט שהוקלד בפריסת מקלדת שגויה: עברית, אנגלית וגרמנית.** אפליקציה לשורת התפריטים של המק, מבית **Genifact**.
 
-הקלדתם `akuo` במקום **שלום**? GeniFix מתקנת: בקיצור אחד (⌘H לעברית), או לבד, תוך כדי הקלדה.
+הקלדתם `akuo` במקום **שלום**? genifix מתקנת: בקיצור אחד (⌘H לעברית), או לבד, תוך כדי הקלדה.
 
-שכחתם להחליף שפה ויצא ג׳יבריש? כתבתם באנגלית במקום בעברית, או בעברית במקום באנגלית? GeniFix היא מחליף שפה אוטומטי ותיקון קלט הפוך למק: ממירה אנגלית לעברית ועברית לאנגלית, ומתקנת טקסט שהוקלד בשפה הלא נכונה. חינם.
+שכחתם להחליף שפה ויצא ג׳יבריש? כתבתם באנגלית במקום בעברית, או בעברית במקום באנגלית? genifix היא מחליף שפה אוטומטי ותיקון קלט הפוך למק: ממירה אנגלית לעברית ועברית לאנגלית, ומתקנת טקסט שהוקלד בשפה הלא נכונה. חינם.
 
 - **⌘H, המר לעברית:** מסמנים טקסט, או רק לוחצים, ואז המילה האחרונה נלקחת. הטקסט מוקלד מחדש בפריסה הנכונה. יש קיצורים גם לאנגלית ולגרמנית.
 - **תיקון תוך כדי הקלדה:** מילה שאינה מילה בשפה שבה הוקלדה, אבל היא מילה בשפה אחרת, מתוקנת ברווח. המקלדת מתחלפת לבד.
@@ -85,13 +85,13 @@ GeniFix is signed with an Apple Developer ID and notarized by Apple. It updates 
 
 ### התקנה
 1. [הורידו את GeniFix.dmg](https://github.com/genifact/genifix-releases/releases/latest/download/GeniFix.dmg) ופתחו אותו.
-2. לחצו פעמיים על **GeniFix**. היא תתקין את עצמה בתיקיית היישומים ותיפתח.
-3. GeniFix תדריך אתכם צעד אחר צעד לאשר גישה בהגדרות המערכת.
+2. לחצו פעמיים על **genifix**. היא תתקין את עצמה בתיקיית היישומים ותיפתח.
+3. genifix תדריך אתכם צעד אחר צעד לאשר גישה בהגדרות המערכת.
 
 האפליקציה חתומה ב-Developer ID ומאושרת על ידי Apple, ומתעדכנת לבד.
 
 ### פרטיות
-מה שאתם מקלידים לא יוצא מהמק ולא נשמר. אין חשבון, אין סטטיסטיקות ואין שרת. הדבר היחיד שנשמר הוא רשימת המילים שלא מתקנים, על המק שלכם. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשות היחידות לרשת הן ל-GitHub: בדיקת העדכונים, והורדה חד-פעמית של הניקוד אם בחרתם בו. בשדות סיסמה GeniFix כבויה לגמרי: לא ממירה, לא מתקנת ולא שומרת דבר.
+מה שאתם מקלידים לא יוצא מהמק ולא נשמר. אין חשבון, אין סטטיסטיקות ואין שרת. הדבר היחיד שנשמר הוא רשימת המילים שלא מתקנים, על המק שלכם. הבדיקה נעשית בבודק האיות של macOS, על המחשב. הבקשות היחידות לרשת הן ל-GitHub: בדיקת העדכונים, והורדה חד-פעמית של הניקוד אם בחרתם בו. בשדות סיסמה genifix כבויה לגמרי: לא ממירה, לא מתקנת ולא שומרת דבר.
 
 </div>
 
